@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity">
+    <TextView
+            android:text="CALCULADORA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/tvTITULO"
+            android:textSize="34sp" android:textColor="#F44336" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="4dp" android:textStyle="bold" app:layout_constraintHorizontal_bias="0.498"/>
+    <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:ems="10"
+            android:id="@+id/etNUMERO1"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTITULO" android:layout_marginTop="12dp"
+            android:hint="PRIMER NUMERO" app:layout_constraintHorizontal_bias="0.499"/>
+    <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:ems="10"
+            android:id="@+id/etNUMERO2"
+            app:layout_constraintTop_toBottomOf="@+id/etNUMERO1" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" android:hint="SEGUNDO NUMERO" android:layout_marginTop="8dp"/>
+    <Button
+            android:text="SUMA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/button5"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etNUMERO2" android:layout_marginTop="20dp"
+            android:layout_marginEnd="200dp" app:layout_constraintHorizontal_bias="0.505"/>
+    <Button
+            android:text="RESTA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/btnRESTAR"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/etNUMERO2" android:layout_marginTop="20dp"
+            android:layout_marginStart="200dp" app:layout_constraintHorizontal_bias="0.481"/>
+    <Button
+            android:text="MULTIPLICACION"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/btnMULTIPLICAR"
+            app:layout_constraintTop_toBottomOf="@+id/button5" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" android:layout_marginTop="8dp" android:layout_marginEnd="175dp"
+            app:layout_constraintHorizontal_bias="0.486"/>
+    <Button
+            android:text="DIVICION"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/btnDIVIDIR"
+            app:layout_constraintTop_toBottomOf="@+id/btnRESTAR" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" android:layout_marginTop="8dp"
+            android:layout_marginStart="200dp" app:layout_constraintHorizontal_bias="0.483"/>
+    <EditText
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:ems="10"
+            android:id="@+id/etRESULTADO"
+            app:layout_constraintTop_toBottomOf="@+id/etNUMERO2" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" android:layout_marginTop="124dp" android:hint="RESULTADO"
+            app:layout_constraintHorizontal_bias="0.499"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
